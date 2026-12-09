@@ -132,7 +132,7 @@ function App() {
             <p>I value readable code, continuous learning and collaboration. From maintaining enterprise systems to integrating AI-powered workflows, I enjoy taking ownership and delivering improvements that make a real difference.</p>
             <div className="stats">
               <div><strong>4<span>+</span></strong><small>Years experience</small></div>
-              <div><strong>5</strong><small>Featured projects</small></div>
+              <div><strong>4</strong><small>Featured projects</small></div>
               <div><strong>Full Stack</strong><small>Development focus</small></div>
             </div>
           </div>
