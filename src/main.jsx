@@ -100,6 +100,7 @@ function App() {
             </div>
             <div className="hero-socials">
               <a href={github} target="_blank" rel="noreferrer"><Github size={17}/> GitHub</a>
+              <a className="button secondary" href={`${import.meta.env.BASE_URL}amit-kumar-resume.pdf`} download="Amit-Kumar-Resume.pdf"><Download size={17}/> Download resume</a>
               <a href={linkedin} target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn</a>
             </div>
           </div>
