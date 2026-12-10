@@ -96,11 +96,11 @@ function App() {
             <p className="hero-intro">Hi, I'm <strong>Amit Kumar</strong> — a Full Stack .NET Developer with 4 years of experience building reliable web applications, APIs and user-focused solutions.</p>
             <div className="hero-actions">
               <a className="button primary" href="#projects">Explore my work <ArrowUpRight size={17}/></a>
+              <a className="button secondary" href={`${import.meta.env.BASE_URL}amit-kumar-resume.pdf`} download="Amit-Kumar-Resume.pdf"><Download size={17}/> Download resume</a>
               <a className="button secondary" href={`mailto:${email}`}><Mail size={17}/> Get in touch</a>
             </div>
             <div className="hero-socials">
               <a href={github} target="_blank" rel="noreferrer"><Github size={17}/> GitHub</a>
-              <a className="button secondary" href={`${import.meta.env.BASE_URL}amit-kumar-resume.pdf`} download="Amit-Kumar-Resume.pdf"><Download size={17}/> Download resume</a>
               <a href={linkedin} target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn</a>
             </div>
           </div>
